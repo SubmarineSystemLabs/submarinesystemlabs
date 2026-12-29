@@ -1,14 +1,20 @@
 <div align="center">
 
+<img src="assets/branding/logo.png"
+     alt="SubmarineSystemLabs logo"
+     width="160">
+
 # SubmarineSystemLabs
 
 ### Engineering Beneath the Surface
 
 Independent Engineering, Research & Continuous Learning
 
-**Research · Learn · Engineer · Reverse · Secure**
+[![GitHub Followers](https://img.shields.io/github/followers/SubmarineSystemLabs?style=flat-square&label=Followers&color=52B8D5)](https://github.com/SubmarineSystemLabs?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/SubmarineSystemLabs?style=flat-square&label=Stars&color=52B8D5)](https://github.com/SubmarineSystemLabs?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/submarinesystemlabs)
 
-[LinkedIn](https://www.linkedin.com/in/submarinesystemlabs)
+**Research · Learn · Engineer · Reverse · Secure**
 
 *Beyond abstraction. Into the core.*
 
