@@ -14,6 +14,11 @@ Independent Engineering, Research & Continuous Learning
 [![GitHub Stars](https://img.shields.io/github/stars/SubmarineSystemLabs?style=flat-square&label=Stars&color=52B8D5)](https://github.com/SubmarineSystemLabs?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/submarinesystemlabs)
 
+[![GitHub Sponsors](https://img.shields.io/badge/Become%20a%20Sponsor-30363D?style=flat-square&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/SubmarineSystemLabs)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/submarinesystemlabs)
+
+*Funding setup in progress.*
+
 **Research · Learn · Engineer · Reverse · Secure**
 
 *Beyond abstraction. Into the core.*
